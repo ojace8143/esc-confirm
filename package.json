@@ -1,0 +1,20 @@
+{
+  "name": "esc-confirm",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.0",
+    "minimatch": "^11.0.8",
+    "@stablelib/ed25519": "^2.1.1"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "allowScripts": {
+    "protobufjs": false
+  }
+}
