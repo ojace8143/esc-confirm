@@ -7,6 +7,13 @@ A simple pi extension that asks you to confirm pressing escape so you don't acci
 pi install npm:@ojace8143/esc-confim
 ```
 
+
+```
+pi install git:github.com/ojace8143/esc-confirm
+```
+```
+```
+
 ## configuration
 to configure: edit "TIMEOUT" in src/index.ts to change how long the confirmation prompt is active. default is 800ms.
 ```
