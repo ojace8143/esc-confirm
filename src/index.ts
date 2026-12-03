@@ -12,6 +12,7 @@
 import { ExtensionAPI, CustomEditor } from "@earendil-works/pi-coding-agent";
 import { matchesKey } from "@earendil-works/pi-tui";
 
+// time to press esc twice before prompt cancels
 const TIMEOUT = 800;
 
 class EscConfirmEditor extends CustomEditor {
@@ -71,12 +72,18 @@ export default function (pi: ExtensionAPI) {
                 ctx.ui.setEditorComponent(
                         (tui, theme, keybindings) =>
                                 new EscConfirmEditor(
-                                        tui, 
-                                        theme, 
-                                        keybindings, 
+                                        tui,
+                                        theme,
+                                        keybindings,
                                         (pending) => {
-                                                ctx.ui.setStatus("esc-confirm", pending ? "Press Esc again to cancel" : undefined,);
-                                        }),
+                                                ctx.ui.setStatus(
+                                                        "esc-confirm",
+                                                        pending
+                                                                ? "Press Esc again to cancel"
+                                                                : undefined,
+                                                );
+                                        },
+                                ),
                 );
         });
 }
