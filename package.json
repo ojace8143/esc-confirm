@@ -1,6 +1,6 @@
 {
   "name": "esc-confirm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "press esc a second time to cancel prompts.",
   "license": "MIT",
   "type": "module",

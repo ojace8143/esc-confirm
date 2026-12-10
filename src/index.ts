@@ -76,8 +76,7 @@ export default function (pi: ExtensionAPI) {
                                         theme,
                                         keybindings,
                                         (pending) => {
-                                                ctx.ui.setStatus(
-                                                        "esc-confirm",
+                                                ctx.ui.setWorkingMessage(
                                                         pending
                                                                 ? "Press Esc again to cancel"
                                                                 : undefined,
